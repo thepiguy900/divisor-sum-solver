@@ -4,14 +4,14 @@ def n(a):
  f=1
  while 1:
   s=2;n=b=i=1
-  while b==1:
+  while b<2:
    c=s
    for _ in range(n):s=(s*s+f)%a
    for _ in range(0,n,32):
     for _ in range(min(n,32)):s=(s*s+f)%a;i=i*(c-s)%a
     b=gcd(i,a)
     if b>1:break
-   n<<=1
+   n*=2
   if b<a:return b
   f+=1
 def i(a):
